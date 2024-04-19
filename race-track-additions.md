@@ -8,6 +8,8 @@ better music why is the first level music like that
 
 redoing the cloud stage texture since i messed it up
 
+if it ends up on steam, workshop custom stages would be good
+
 -------------track ideas-----------------
 
 maybe like a level thats caught up in a tornado???
