@@ -1,1 +1,1 @@
-welcome! here is where i will put all the ideas for the game and maybe even do something with them one day!
+welcome! here is where i will put all the ideas for the game and maybe even do something with them one day! link to the official itch page: https://pymxolbo.itch.io/blizzysjoyousracing5exlamationpoints
