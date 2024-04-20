@@ -10,7 +10,19 @@ being able to temporarily nerf some of the players stats but then put them back 
 
 ----------------------floor plans------------------------
 
-6: 5 waves of enemies spawn in an arena type area
+tutorial: fight against a really weak enemy with some extra windows to explain how to attack and what items are ✅
+
+1: simple maze with some items hidden about and a boss ✅
+ 
+2: you have to hunt down a very large and powerful enemy while trying not to die to it and there isnt a way to hide also there are some items ✅
+
+3: being surrounded by enemies with a 3 minute time limit and a window showing how much time is left ✅
+
+4: decently large maze with some demon enemies that are really strong and you just have to collect some coins ✅
+
+5: first floor but it has p*kemon cave darkness and all the enemies are stronger and all the items are different ✅
+
+6: 5 waves of enemies spawn in an arena type area ✅
 
 7: ice floor where you take some damage over time
 
