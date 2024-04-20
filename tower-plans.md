@@ -10,27 +10,27 @@ being able to temporarily nerf some of the players stats but then put them back 
 
 ----------------------floor plans------------------------
 
-6:
+6: 5 waves of enemies spawn in an arena type area
 
 7: ice floor where you take some damage over time
 
-8:
+8: forest where the player's vision is obscured by the trees since its top-down
 
-9:
+9: dungeon prison thing with a bunch of skeletons
 
-10:
+10: run along a path to get to the end while enemies shoot projectiles at you on either side
 
-11:
+11: wave thing again but like 20-40 waves now maybe have some rng apply there
 
-12:
+12: island where land slowly gets smaller and you have to defeat a bunch of enemies that are coming from the water also you cant go in the water
 
-13:
+13: another maze but this time there are like over 500 enemies and it takes like 10 minutes to get from one side to the other
 
-14:
+14: get somebody to collab with for this stage
 
-15:
+15: water floor where you are slower but enemies arent slower since they are fish
 
-16:
+16: 
 
 17:
 
