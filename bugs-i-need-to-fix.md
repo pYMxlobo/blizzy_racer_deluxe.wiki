@@ -1,4 +1,4 @@
-whenever you die in a scene you cant progress past the tutorial until restarting the game
+whenever you die in a scene you cant progress past the tutorial until restarting the game ✅
 
 you can activate flash while going backwards
 
