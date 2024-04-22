@@ -31,3 +31,29 @@ glasses that let you see the actual numbers for your hp and drift meter
 sledgehammer that increases crit (full drift charge) multiplier
 
 i have run out of ideas
+
+------------------existing items but im not changing the name of the page------------------------
+
+axel: increases rotation speed by 0.1
+
+battery: increases turn charge (how much meter you build by turning) by 0.01
+
+brake fluid: increases player attack by 2?
+
+eyes of truth: allows one to see the truth of their enemies
+
+gear: max forward speed goes up by 50
+
+metal plate: max health goes up by 10
+
+oil: forward accel goes up by 2 backward accel goes up by 1
+
+the orb: increases held_back variable which is what is multiplied to the max forward speed so increasing it actually makes it faster dont worry about it
+
+voidbox: max drift goes up by 0.5
+
+wrench: regen multiplier goes up by 0.1
+
+blackhole: warp time goes up by 0.01 which is how long you are in a state of having the funny flash color
+
+coin: increases how many coins you have. only really useful for stages where you have to collect coins
