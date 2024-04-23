@@ -16,7 +16,7 @@ if i can figure out how to do it a map that lets you see enemies on a full view 
 
 syringe that decreases how long it takes to regen hp
 
-jar of jam that just gives you 30 hp
+jar of jam that just gives you 30 hp ✅
 
 pillow that lets you regen hp very quickly while still
 
@@ -57,3 +57,5 @@ wrench: regen multiplier goes up by 0.1
 blackhole: warp time goes up by 0.01 which is how long you are in a state of having the funny flash color
 
 coin: increases how many coins you have. only really useful for stages where you have to collect coins
+
+jam: gives you 30 health (not max health)
