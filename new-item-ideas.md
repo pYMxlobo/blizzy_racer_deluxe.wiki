@@ -30,6 +30,8 @@ glasses that let you see the actual numbers for your hp and drift meter
 
 sledgehammer that increases crit (full drift charge) multiplier
 
+vampire's lower jaw that lets you heal 50% of the damage you deal
+
 i have run out of ideas
 
 ------------------existing items but im not changing the name of the page------------------------
