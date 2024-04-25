@@ -36,7 +36,7 @@ wheel that increases max speed and accel in both directions
 
 steel plate that increases max hp more than metal plate
 
-velcro spikes that increase attack damage a lot
+lance that increase attack damage a lot
 
 coin that increases a random stat by a small amount
 
