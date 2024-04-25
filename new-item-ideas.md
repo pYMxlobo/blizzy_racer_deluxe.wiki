@@ -32,6 +32,16 @@ sledgehammer that increases crit (full drift charge) multiplier
 
 vampire's lower jaw that lets you heal 50% of the damage you deal
 
+wheel that increases max speed and accel in both directions
+
+steel plate that increases max hp more than metal plate
+
+velcro spikes that increase attack damage a lot
+
+coin that increases a random stat by a small amount
+
+the yuck that decreases current hp by 80% but increases regen multiplier by 0.3
+
 i have run out of ideas
 
 ------------------existing items but im not changing the name of the page------------------------
