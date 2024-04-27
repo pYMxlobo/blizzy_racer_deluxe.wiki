@@ -14,6 +14,10 @@ the yuck that decreases current hp by 80% but increases regen multiplier by 0.3
 
 vampire tooth that lets you heal a bit of the damage you deal
 
+system orb or menu or smth that enabled a window that shows you all your current stats
+
+encyclopedia that opens a window that shows the description of the last item you picked up
+
 i have run out of ideas
 
 ------------------existing items but im not changing the name of the page------------------------
