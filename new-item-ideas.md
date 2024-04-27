@@ -42,6 +42,8 @@ coin that increases a random stat by a small amount
 
 the yuck that decreases current hp by 80% but increases regen multiplier by 0.3
 
+vampire tooth that lets you heal a bit of the damage you deal
+
 i have run out of ideas
 
 ------------------existing items but im not changing the name of the page------------------------
