@@ -26,7 +26,7 @@ item that lets you skip a stage but you dont get anything from that stage and yo
 
 shield that reduces damage taken ✅
 
-glasses that let you see the actual numbers for your hp and drift meter
+glasses that let you see the actual numbers for your hp and drift meter ✅
 
 sledgehammer that increases crit (full drift charge) multiplier ✅
 
