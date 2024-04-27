@@ -1,9 +1,6 @@
 i need more of them so i will shove some here:
 
-
-
-"eye that sees through" that lets you see debug collision stuff
-
+"eye that sees through" that lets you see debug collision stuff (all the work is done i just dont think i can turn on seeing that using gdscript)
 
 if i can figure out how to do it a map that lets you see enemies on a full view of the stage in a separate popup would be good but probably only usable like 3 times before needing a new one
 
