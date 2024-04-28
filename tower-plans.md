@@ -26,7 +26,7 @@ tutorial: fight against a really weak enemy with some extra windows to explain h
 
 7: ice floor where you take some damage over time ✅
 
-8: forest where the player's vision is obscured by the trees since its top-down
+8: forest where the player's vision is obscured by the trees since its top-down ✅
 
 9: dungeon prison thing with a bunch of skeletons
 
