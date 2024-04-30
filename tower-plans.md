@@ -1,6 +1,6 @@
 at least 50 floors
 
-damage over time effect
+damage over time effect ✅
 
 stage hazards like wind and ramps and such (also good for race tracks)
 
@@ -30,19 +30,19 @@ tutorial: fight against a really weak enemy with some extra windows to explain h
 
 9: dungeon prison thing with a bunch of skeletons
 
-10: run along a path to get to the end while enemies shoot projectiles at you on either side
+10: big slime boss that you damage by killing the monsters it sends out to attack you
 
-11: wave thing again but like 20-40 waves now maybe have some rng apply there
+11: run along a path to get to the end while enemies shoot projectiles at you on either side
 
-12: island where land slowly gets smaller and you have to defeat a bunch of enemies that are coming from the water also you cant go in the water
+12: wave thing again but like 20-40 waves now maybe have some rng apply there
 
-13: another maze but this time there are like over 500 enemies and it takes like 10 minutes to get from one side to the other
+13: island where land slowly gets smaller and you have to defeat a bunch of enemies that are coming from the water also you cant go in the water
 
-14: get somebody to collab with for this stage
+14: another maze but this time there are like over 500 enemies and it takes like 10 minutes to get from one side to the other
 
-15: water floor where you are slower but enemies arent slower since they are fish
+15: get somebody to collab with for this stage
 
-16: 
+16: water floor where you are slower but enemies arent slower since they are fish
 
 17:
 
@@ -50,7 +50,7 @@ tutorial: fight against a really weak enemy with some extra windows to explain h
 
 19:
 
-20:
+20: big strong knight guy that swings a big sword around and has actual attack patterns and such and is animated instead of singular png
 
 21:
 
@@ -70,7 +70,7 @@ tutorial: fight against a really weak enemy with some extra windows to explain h
 
 29:
 
-30:
+30:  foul beast that haunts a castle long forgotten. NOT A DRAGON
 
 31:
 
@@ -90,9 +90,9 @@ tutorial: fight against a really weak enemy with some extra windows to explain h
 
 39:
 
-40: lava floor with no walls but instead if you fall off the ground you just fall in lava and die
+40: a seemingly normal floor 1 enemy that has a lot more hp and attack tho but when it dies it splits into two and does that until the hp falls below 1 max and then the thing dies but there are like a lot of them after enough splitting so its hard and probably laggy
 
-41:
+41: lava floor with no walls but instead if you fall off the ground you just fall in lava and die
 
 42:
 
@@ -108,6 +108,6 @@ tutorial: fight against a really weak enemy with some extra windows to explain h
 
 48:
 
-49:
+49: cool dragon boss idk figure it out yourself
 
 50 / final: race against yourself on a really hard map
