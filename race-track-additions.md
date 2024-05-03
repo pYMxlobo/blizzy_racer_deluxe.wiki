@@ -1,3 +1,4 @@
+### general plans
 at least like 10 more of varying difficulty i need more easier tracks they cant all be super hard
 
 actual pathfinding for the racers instead of just pathfollow2d's below a path2d
@@ -10,7 +11,7 @@ redoing the cloud stage texture since i messed it up
 
 if it ends up on steam, workshop custom stages would be good
 
--------------track ideas-----------------
+### track ideas
 
 maybe like a level thats caught up in a tornado???
 
