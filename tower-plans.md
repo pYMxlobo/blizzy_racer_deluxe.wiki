@@ -1,3 +1,4 @@
+### ideas
 at least 50 floors
 
 damage over time effect ✅
@@ -8,7 +9,7 @@ redoing some textures maybe
 
 being able to temporarily nerf some of the players stats but then put them back to normal after
 
-----------------------floor plans------------------------
+### floor plans
 
 tutorial: fight against a really weak enemy with some extra windows to explain how to attack and what items are ✅
 
