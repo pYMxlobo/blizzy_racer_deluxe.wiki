@@ -1,3 +1,4 @@
+### plans
 i need more of them so i will shove some here:
 
 "eye that sees through" that lets you see debug collision stuff (all the work is done i just dont think i can turn on seeing that using gdscript)
@@ -20,7 +21,7 @@ encyclopedia that opens a window that shows the description of the last item you
 
 i have run out of ideas
 
-------------------existing items but im not changing the name of the page------------------------
+### existing items
 
 axel: increases rotation speed by 0.1
 
